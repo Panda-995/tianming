@@ -42,6 +42,9 @@ secrets.json
 *.bak*
 *.log
 *.yml
+!.github/
+!.github/workflows/
+!.github/workflows/*.yml
 
 # 预览验证产物（截图 / 临时镜头）
 preview/**/*verify.png
