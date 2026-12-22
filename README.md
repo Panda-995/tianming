@@ -241,3 +241,15 @@ web/
 ## License
 
 MIT License，详见 [`LICENSE`](LICENSE)。
+
+---
+
+## Support | 支持
+
+如果这个项目对你有帮助，欢迎赞赏支持！
+
+<p align="center">
+  <img src=".github/赞赏码.png" width="200" alt="赞赏码">
+  <br>
+  <sub>赞赏码</sub>
+</p>
